@@ -1,4 +1,4 @@
-After [compiling a project](Compile-Firmware) for the `stm32f767` platform, you need to flash the firmware to the board. This article describes how to connect to a board and flash using STM32CubeProgrammer.
+After [compiling a project](Compiling-Firmware) for the `stm32f767` platform, you need to flash the firmware to the board. This article describes how to connect to a board and flash using STM32CubeProgrammer.
 
 # Install STM32CubeProgrammer
 
