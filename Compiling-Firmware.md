@@ -5,8 +5,8 @@ We have a CMake build system and Makefile front end. The Makefile expects 2 vari
 
 # Makefile Variables
 
-1. `#!bash PROJECT=<project-name>` is the name of the project folder relative to `firmware/projects`.
-2. `#!bash PLATFORM=<platform-name>` is the name of the platform _folder_ relative to `firmware/projects/<project_name>/platforms/`.
+1. `PROJECT=<project-name>` is the name of the project folder relative to `firmware/projects`.
+2. `PLATFORM=<platform-name>` is the name of the platform _folder_ relative to `firmware/projects/<project_name>/platforms/`.
 
 For example, to compile the Blink project for the CLI platform, you would execute
 
