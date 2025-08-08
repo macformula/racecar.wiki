@@ -2,6 +2,8 @@
 
 **Firmware**
 
+- [Debugging(Debugging)
+
 **Help**
 
 - [Glossary](Glossary)
