@@ -14,19 +14,15 @@ This variation affects the total bits transmitted and, in turn, the bus load. To
 
 The message length in a CAN frame can be calculated as a function of the data length. This calculation includes several fixed fields and a variable data field, which changes based on the message's data content.
 
-<figure markdown="span">
-![Can Frame Bits](img/can-frame-Light.png#only-light)
-![Can Frame Bits](img/can-frame-Dark.png#only-dark)
-<figcaption>Standard CAN frame bit composition.<br>Adapted from <a href="https://www.csselectronics.com/pages/can-bus-simple-intro-tutorial">CSS Electronics</a></figcaption>
-</figure>
+<img width="2403" height="396" alt="can-frame-Light drawio" src="https://github.com/user-attachments/assets/8807686f-d200-44fc-9427-1354aaa91d1c" />
+
+_Standard CAN frame bit composition. Adapted from [CSS Electronics](https://www.csselectronics.com/pages/can-bus-simple-intro-tutorial)_
 
 Each CAN frame consists of several fields with fixed bit lengths, plus a variable-length data field. The total frame length is:
 
 $$1 + 11 + 1 + 6 + 8x + 16 + 2 + 7 = 44 + 8x \text{ bits}$$
 
 where $x$ represents the number of bytes in the data field.
-
---------------------------------------
 
 ## Total CAN Traffic
 
