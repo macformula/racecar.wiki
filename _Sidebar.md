@@ -4,6 +4,7 @@
 
 - [Compiling Firmware](Compiling-Firmware)
 - [Debugging](Debugging)
+- [Flashing Firmware](Flashing-Firmware)
 
 **Lessons**
 
