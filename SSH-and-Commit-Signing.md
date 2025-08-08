@@ -74,11 +74,11 @@ On Linux/Mac:
 
 Go to <https://github.com/settings/ssh> and scroll down to the "Vigilant Mode" section. Enable "Enable Vigilant Mode".
 
-<img width="976" height="166" alt="vigilant-mode" src="https://github.com/user-attachments/assets/c9593929-796b-4e07-ad5d-33d82692ec05" />
+![vigilant-mode](img/SSH-and-Commit-Signing/vigilant-mode.png)
 
 This will now mark and display all of your commits with a signature verification status tag.
 
-<img width="826" height="174" alt="marked-commits" src="https://github.com/user-attachments/assets/f81c1fd6-901a-4f8e-a84e-8ae37e296da7" />
+![marked-commits](img/SSH-and-Commit-Signing/marked-commits.png)
 
 Verify your commits are signed by checking your commit history on GitHub for "Verified" tags.
 
@@ -96,7 +96,7 @@ To convert to SSH, run the following command, replacing `orgname` and `reponame`
 
 To avoid this manual configuration in the future, clone repositories using their SSH URL instead of HTTPS.
 
-<img width="474" height="389" alt="clone-with-ssh" src="https://github.com/user-attachments/assets/e0ef53ce-92e1-4a6f-bed5-13c8dcdc26fc" />
+![clone-with-ssh](img/SSH-and-Commit-Signing/clone-with-ssh.png)
 
 # External Resources
 

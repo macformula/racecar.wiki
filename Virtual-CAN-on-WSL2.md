@@ -61,16 +61,16 @@ To ensure compatibility, you need the specific kernel version of WSL2.
 
     A menu interface should open. Use this to enable the necessary drivers for Virtual CAN.
 
-<img width="1400" height="660" alt="gui1" src="https://github.com/user-attachments/assets/91c97420-ab6b-4053-82e0-a47b0afbcccf" />
+![gui1](img/Virtual-CAN-on-WSL2/gui1.png)
 
 ### Enable CAN Drivers
 
 - Navigate to **Networking Support** and press `Enter`.
 - Select **CAN BUS subsystem support** by pressing `M`, then press `Enter`.
 
-<img width="1400" height="654" alt="gui2" src="https://github.com/user-attachments/assets/e00a85f9-e737-4532-9941-e49e4952e0ab" />
+![gui2](img/Virtual-CAN-on-WSL2/gui2.png)
 
-<img width="1400" height="659" alt="gui3" src="https://github.com/user-attachments/assets/9686b150-2ee3-4f0a-95e9-7363b5474757" />
+![gui3](img/Virtual-CAN-on-WSL2/gui3.png)
 
 ### Enable CAN Device Drivers
 
@@ -78,7 +78,7 @@ To ensure compatibility, you need the specific kernel version of WSL2.
 - For each driver shown in the screenshot, press `M` to enable as a module.
 - Save and exit the configuration menu.
 
-<img width="1400" height="661" alt="gui4" src="https://github.com/user-attachments/assets/adb2a64c-2fd9-4461-8b1a-ad66dad1295f" />
+![gui4](img/Virtual-CAN-on-WSL2/gui4.png)
 
 ## Step 4: Compile and Install Kernel Modules
 

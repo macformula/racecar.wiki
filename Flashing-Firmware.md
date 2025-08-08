@@ -14,7 +14,7 @@ Most development boards (such as the [Nucleo-144](https://www.st.com/en/evaluati
 
 Simply connect the board to your laptop with a USB cable.
 
-<img width="1011" height="569" alt="nucleo144-f767zi" src="https://github.com/user-attachments/assets/65135a72-3f16-4d1a-ae49-2897be11b8eb" />
+![nucleo144-f767zi](img/Flashing-Firmware/nucleo144-f767zi.png)
 
 _ST-Link on Nucleo-144 F767ZI_
 
@@ -24,13 +24,13 @@ The vehicle ECUs are not development boards. They are bare STM32F7 processors so
 
 You will need and external ST-Link and a USB cable from the blue tool chest in the Hatch bay. Some of the ST-Links are Micro-USB and others are USB-C. We should have cables for both.
 
-<img width="1418" height="849" alt="chest-bags" src="https://github.com/user-attachments/assets/d0521719-bd45-4327-be8d-f6eba19f27bd" />
+![chest-bags](img/Flashing-Firmware/chest-bags.png)
 
 _ST-Link and cables are kept in bags in this drawer. Return them when finished!_
 
 Please wrap the ST-Link in electrical tape since it has exposed conductors and is very easy to fry.
 
-![etape](https://github.com/user-attachments/assets/4d5b15d4-018c-49aa-bae7-8105103c3a90)
+![etape](img/Flashing-Firmware/etape.jpg)
 
 _E-Tape would have prevented the Great ST-Link Massacre of Comp '24._
 
@@ -39,10 +39,9 @@ _E-Tape would have prevented the Great ST-Link Massacre of Comp '24._
 
     Both ends of the ribbon cable have a tab which must align with the notch on the connector.
 
-    ![notch-2](https://github.com/user-attachments/assets/fa9f7b18-0f1c-491f-a092-fe843e86f777)
+    ![notch-2](img/Flashing-Firmware/notch-2.jpg)
 
     _Connector tab and notch_
-
 
 3. Power on the ECU. Talk to an upper year SW or Electrical member for help.
 4. Connect your laptop to the ST-Link using the USB cable.
@@ -51,23 +50,17 @@ _E-Tape would have prevented the Great ST-Link Massacre of Comp '24._
 
 Full setup:
 
-![](img/setup_labelled.jpg)
-![setup_labelled](https://github.com/user-attachments/assets/e894a360-7710-4fd9-abb2-08a83812d394)
-
+![](img/Flashing-Firmware/setup_labelled.jpg)
 
 # Open STM32CubeProgrammer
 
 Run the program. It will open to a screen like this:
 
-<figure markdown="span">
-![](img/cubeprog_firstscreen.png){ width="100%" }
-</figure>
+![](img/Flashing-Firmware/cubeprog_firstscreen.png)
 
 ## Connect to the STM32 with ST Link
 
-<figure markdown="span">
-![](img/cubeprog_diagram-STLink.png){ width="60%" }
-</figure>
+![](img/Flashing-Firmware/cubeprog_diagram-STLink.png)
 
 1. Select __ST-LINK__ as the programming interface.
 2. Select the ST-Link device serial number. There should only be one option if you are plugged into a single device.
@@ -76,9 +69,7 @@ Run the program. It will open to a screen like this:
 
 ## Flash your program
 
-<figure markdown="span">
-![](img/cubeprog_diagram-Download.png){ width="80%" }
-</figure>
+![](img/Flashing-Firmware/cubeprog_diagram-Download.png)
 
 1. Switch to the __Download__ window.
 2. Select the binary file to flash. This is the `.bin` file located in
