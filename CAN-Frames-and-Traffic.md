@@ -14,7 +14,7 @@ This variation affects the total bits transmitted and, in turn, the bus load. To
 
 The message length in a CAN frame can be calculated as a function of the data length. This calculation includes several fixed fields and a variable data field, which changes based on the message's data content.
 
-<img alt="can-frame-Light drawio" src="https://github.com/user-attachments/assets/8807686f-d200-44fc-9427-1354aaa91d1c" />
+![CAN Frame](img/CAN-Traffic/can-frame-Light.png)
 
 _Standard CAN frame bit composition. Adapted from [CSS Electronics](https://www.csselectronics.com/pages/can-bus-simple-intro-tutorial)_
 
