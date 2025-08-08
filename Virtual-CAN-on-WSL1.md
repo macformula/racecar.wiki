@@ -1,5 +1,3 @@
-# Virtual CAN on WSL2
-
 By default, WSL2 does not support Virtual CAN, however it can be enabled by building a custom WSL2 kernel.
 
 > [!WARNING]
