@@ -3,6 +3,7 @@
 **Firmware**
 
 - [Development Environment Setup](Firmware-Development-Setup)
+    - [VSCode Setup](VSCode-Setup)
 - [Compiling Firmware](Compiling-Firmware)
 - [Flashing Firmware](Flashing-Firmware)
 - [Debugging](Debugging)
