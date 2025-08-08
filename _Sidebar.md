@@ -2,6 +2,7 @@
 
 **Firmware**
 
+- [Compiling Firmware](Compiling-Firmware)
 - [Debugging](Debugging)
 
 **Help**
