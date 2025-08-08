@@ -146,4 +146,4 @@ With the environment activated, change into `racecar/` and install CANgen:
 
 ---
 
-You can now start developing in `racecar`! However, you should configure your IDE, so check out [VS Code Setup](VS-Code-Setup)
+You can now start developing in `racecar`! However, you should configure your IDE, so check out [VS Code Setup](VSCode-Setup)
