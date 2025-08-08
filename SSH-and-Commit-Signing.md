@@ -1,11 +1,9 @@
-# SSH and Commit Signing
-
 This tutorial will guide you through setting up an SSH key and commit signing for GitHub. SSH keys are a more secure way to connect to GitHub, rather than other protocols like HTTPS. Commit signing is used to verify that commits are coming from you and have not been tampered with.
 
 > [!NOTE]
 > You must have a [verified email address on GitHub](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-email-preferences/verifying-your-email-address) to add SSH keys and sign commits.
 
-## Create an SSH Key
+# Create an SSH Key
 
 In a bash terminal, enter the following command:
 
@@ -47,7 +45,7 @@ ssh -T git@github.com
 Type "yes" when it asks if you want to continue connecting.
 You should see a message like "Hi username! You've successfully authenticated, but GitHub does not provide shell access."
 
-## Enable Commit Signing
+# Enable Commit Signing
 
 To add a signing key to your GitHub account, go to <https://github.com/settings/ssh/new>.
 
@@ -72,7 +70,7 @@ On Linux/Mac:
     git config --global commit.gpgsign true
 
 
-## Enable Vigilant Mode
+# Enable Vigilant Mode
 
 Go to <https://github.com/settings/ssh> and scroll down to the "Vigilant Mode" section. Enable "Enable Vigilant Mode".
 
@@ -84,7 +82,7 @@ This will now mark and display all of your commits with a signature verification
 
 Verify your commits are signed by checking your commit history on GitHub for "Verified" tags.
 
-## Set Repo to Use SSH
+# Set Repo to Use SSH
 
 It is likely your repository is using HTTPS to connect to GitHub. To check which remote URL is currently being used, run the following terminal command inside of a repository:
 
@@ -100,7 +98,7 @@ To avoid this manual configuration in the future, clone repositories using their
 
 <img width="474" height="389" alt="clone-with-ssh" src="https://github.com/user-attachments/assets/e0ef53ce-92e1-4a6f-bed5-13c8dcdc26fc" />
 
-## Resources
+# External Resources
 
 - [Generating a new SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
 
