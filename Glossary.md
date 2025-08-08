@@ -4,10 +4,6 @@ Analog-to-Digital Converter. A microcontroller peripheral which measures analog 
 
 # BMS
 
-Battery Management System.
-
-# BMS
-
 Battery Management System. A vehicle device responsible for consistently and safely drawing power from the accumulator / battery.
 
 # CAN
