@@ -2,7 +2,7 @@
 
 **Firmware**
 
-- [Debugging(Debugging)
+- [Debugging](Debugging)
 
 **Help**
 
