@@ -1,5 +1,3 @@
-# Orion BMS
-
 We use the Orion BMS 2. The Battery Management System is a device in our car which monitors the state of the accumulator (HV battery). It measures voltage, current, and SoC and uses this information to safely manage the discharge rate and battery health.
 
 Follow this guide to set up the Orion BMS for debugging.
