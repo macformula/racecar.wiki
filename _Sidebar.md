@@ -1,3 +1,3 @@
 **Tutorials**
 
-[Virtual CAN on WSL2](Glossary.md)
+[Virtual CAN on WSL2](Glossary)
