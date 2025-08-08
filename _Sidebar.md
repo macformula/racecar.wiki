@@ -5,6 +5,10 @@
 - [Compiling Firmware](Compiling-Firmware)
 - [Debugging](Debugging)
 
+**Lessons**
+
+- [CAN Frames and Traffic](CAN-Frames-and-Traffic)
+
 **Help**
 
 - [Glossary](Glossary)
