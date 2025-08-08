@@ -14,10 +14,9 @@ Most development boards (such as the [Nucleo-144](https://www.st.com/en/evaluati
 
 Simply connect the board to your laptop with a USB cable.
 
-<figure markdown="span">
-  ![nucleo stlink](img/nucleo144-f767zi.png){ width="100%" }
-  <figcaption>ST-Link on Nucleo-144 F767ZI</figcaption>
-</figure>
+<img width="1011" height="569" alt="nucleo144-f767zi" src="https://github.com/user-attachments/assets/65135a72-3f16-4d1a-ae49-2897be11b8eb" />
+
+_ST-Link on Nucleo-144 F767ZI_
 
 ## Vehicle ECUs
 
@@ -25,27 +24,25 @@ The vehicle ECUs are not development boards. They are bare STM32F7 processors so
 
 You will need and external ST-Link and a USB cable from the blue tool chest in the Hatch bay. Some of the ST-Links are Micro-USB and others are USB-C. We should have cables for both.
 
-<figure markdown="span">
-![](img/chest-bags.png){ width="80%" }
-<figcaption>ST-Link and cables are kept in bags in this drawer. Return them when finished!</figcaption>
-</figure>
+<img width="1418" height="849" alt="chest-bags" src="https://github.com/user-attachments/assets/d0521719-bd45-4327-be8d-f6eba19f27bd" />
+
+_ST-Link and cables are kept in bags in this drawer. Return them when finished!_
 
 Please wrap the ST-Link in electrical tape since it has exposed conductors and is very easy to fry.
 
-<figure markdown="span">
-![](img/etape.jpg){ width="80%" }
-<figcaption>E-Tape would have prevented the Great ST-Link Massacre of Comp '24.</figcaption>
-</figure>
+![etape](https://github.com/user-attachments/assets/4d5b15d4-018c-49aa-bae7-8105103c3a90)
+
+_E-Tape would have prevented the Great ST-Link Massacre of Comp '24._
 
 1. Ensure the ECU is off (not receiving power) and the USB is not connected to your laptop.
 2. Carefully connect the grey ribbon cable to the ST-Link and the JTAG connector on the ECU board.
 
     Both ends of the ribbon cable have a tab which must align with the notch on the connector.
 
-    <figure markdown="span">
-    ![](img/notch-2.jpg){ width="80%" }
-    <figcaption>Connector tab and notch</figcaption>
-    </figure>
+    ![notch-2](https://github.com/user-attachments/assets/fa9f7b18-0f1c-491f-a092-fe843e86f777)
+
+    _Connector tab and notch_
+
 
 3. Power on the ECU. Talk to an upper year SW or Electrical member for help.
 4. Connect your laptop to the ST-Link using the USB cable.
@@ -55,6 +52,8 @@ Please wrap the ST-Link in electrical tape since it has exposed conductors and i
 Full setup:
 
 ![](img/setup_labelled.jpg)
+![setup_labelled](https://github.com/user-attachments/assets/e894a360-7710-4fd9-abb2-08a83812d394)
+
 
 # Open STM32CubeProgrammer
 
