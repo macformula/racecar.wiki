@@ -35,17 +35,17 @@ To debug a program, the OpenOCD server must be started and GDB connected to it.
 
 1. Build your project for the `stm32f767` platform. See [Compiling a Project](../firmware/compile-project.md) for more details:
 
-    make PROJECT=Demo/Blink PLATFORM=stm32f767 build
+        make PROJECT=Demo/Blink PLATFORM=stm32f767 build
 
 2. Plug your board into your computer and ensure it is powered on.
 
 3. Start the OpenOCD server:
 
-    make PROJECT=Demo/Blink PLATFORM=stm32f767 debug-openocd
+        make PROJECT=Demo/Blink PLATFORM=stm32f767 debug-openocd
 
 4. In a separate terminal, start GDB:
 
-    make PROJECT=Demo/Blink PLATFORM=stm32f767 debug-gdb
+        make PROJECT=Demo/Blink PLATFORM=stm32f767 debug-gdb
 
 5. Start debugging in the GDB terminal. See the list of common commands and an example below.
 
